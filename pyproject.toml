@@ -47,7 +47,6 @@ markers = [
 
 [tool.setuptools]
 package-dir = {"" = "src"}
-py-modules = ["main", "parcelpilot", "settings"]
 
 [tool.ruff]
 line-length = 100
@@ -55,3 +54,7 @@ target-version = "py312"
 
 [tool.ruff.lint]
 select = ["E", "F", "I"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["parcelpilot*"]
